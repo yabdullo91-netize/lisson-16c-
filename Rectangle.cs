@@ -1,0 +1,23 @@
+using System;
+
+namespace lisson_17;
+
+public class Rectangle:Shape
+{
+    private double _length;
+    private double _width;
+    public Rectangle(double length, double width)
+    {
+        _length = length;
+        _width = width;
+    }
+
+    public override double CalculateArea()
+    {
+        return _length*_width;
+    }
+    public override string PrintDescription()
+    {
+        return base.PrintDescription() ;
+    }
+}
